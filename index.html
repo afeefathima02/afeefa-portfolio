@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Afeefa | Web Developer & Creator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <img src="images/afeefa.jpg" alt="Afeefa" class="profile-pic" />
+    <h1>Hi, I'm Afeefa 👩‍💻</h1>
+    <h2><span id="typed"></span></h2>
+    <a href="#about" class="btn">Know Me More</a>
+  </header>
+
+  <!-- About Me -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I’m a BCA student passionate about Web Development, AI, and solving problems with Python. I also love cooking and painting!</p>
+    <ul>
+      <li>🎓 BCA 1st Year</li>
+      <li>💻 Aspiring Web Developer</li>
+      <li>🍳 Award-winning Cook</li>
+      <li>🎨 Coffee Painting Enthusiast</li>
+    </ul>
+  </section>
+
+  <!-- Strengths -->
+  <section id="strengths">
+    <h2>My Strengths</h2>
+    <div class="cards">
+      <div class="card">🧠 Problem Solving</div>
+      <div class="card">🎯 Focused Learner</div>
+      <div class="card">💡 Creative Thinker</div>
+      <div class="card">🤝 Team Player</div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div class="skill">Python <div class="bar"><div class="fill" style="width: 90%"></div></div></div>
+      <div class="skill">HTML/CSS/JS <div class="bar"><div class="fill" style="width: 85%"></div></div></div>
+      <div class="skill">AI/ML <div class="bar"><div class="fill" style="width: 60%"></div></div></div>
+      <div class="skill">Cooking <div class="bar"><div class="fill" style="width: 95%"></div></div></div>
+      <div class="skill">Painting <div class="bar"><div class="fill" style="width: 80%"></div></div></div>
+    </div>
+  </section>
+
+  <!-- Interests -->
+  <section id="interests">
+    <h2>Interests</h2>
+    <div class="interest-grid">
+      <img src="images/ai.jpg" alt="AI" />
+      <img src="images/webdev.jpg" alt="Web Dev" />
+      <img src="images/cooking.jpg" alt="Cooking" />
+      <img src="images/painting.jpg" alt="Painting" />
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">Portfolio Website</div>
+    <div class="project-card">Python Solver App</div>
+    <div class="project-card">AI News Aggregator</div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="achievements">
+      <img src="images/trophy.png" alt="Trophy" />
+      <ul>
+        <li>🥇 1st Prize – Cooking Competition</li>
+        <li>🥈 2nd Prize – Coffee Painting</li>
+        <li>🎓 Active in inter-department events</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <h2>My Blog</h2>
+    <div class="blog-post">
+      <h3>Why I Love Python 🐍</h3>
+      <p>Python makes problem-solving fun and intuitive. I use it for everything from web apps to AI experiments.</p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="images/cooking.jpg" alt="Cooking" />
+      <img src="images/painting.jpg" alt="Painting" />
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Made with ❤️ by Afeefa</p>
+  </footer>
+
+  <script>
+    new Typed("#typed", {
+      strings: ["Web Developer", "AI Enthusiast", "Creative Cook", "Problem Solver"],
+      typeSpeed: 60,
+      backSpeed: 40,
+      loop: true
+    });
+  </script>
+</body>
+</html>
